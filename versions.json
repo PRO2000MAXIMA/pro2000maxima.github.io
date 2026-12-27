@@ -6,7 +6,9 @@
         "installer_name": "",
         "changelog": [
             "VERSION 7.8.30"
-        ]
+        ],
+        "sha256": "d499577d7f6b6ffeecbb377fda79949ee8cca628ac3b6eb1ec9004583f459afc",
+        "signature": "EtW-C_JQJqVdBuZL4--fm5-G-oxifSh08GTMuaai7c5pnJGAouW_2HqZSdY5q1MltGWi6pN3B19LlsqBna8DDg"
     },
     "history": []
 }
