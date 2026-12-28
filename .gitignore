@@ -56,3 +56,46 @@ Nueva carpeta/
 pagina/
 tmp/
 temp/
+
+# --------------------------------------------
+# DATOS PRIVADOS Y CREDENCIALES (NO publicar nunca)
+# --------------------------------------------
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+license.key
+*private*key*
+*.secret
+*.token
+admin_license_auth.json
+clientes_hwid.json
+github_token.local.json
+claves/
+backups/
+documentos/
+
+# Bases de datos y copias locales
+*.db
+*.db-journal
+*.db3
+*.mdb
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.dump
+*.sql
+
+# Scripts y ejecutables locales (las builds van en Releases)
+*.py
+*.pyc
+*.bat
+*.cmd
+*.ps1
+*.exe
+*.msi
