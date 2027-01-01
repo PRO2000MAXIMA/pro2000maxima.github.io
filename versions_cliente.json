@@ -1,14 +1,14 @@
 {
     "latest": {
-        "version": "v7.8.32",
+        "version": "v7.8.33",
         "date": "",
-        "url": "https://github.com/PRO2000MAXIMA/pro2000maxima.github.io/releases/download/cliente-v7.8.32/PRO-2000_Cliente_Installer_v7.8.32.exe",
+        "url": "https://github.com/PRO2000MAXIMA/pro2000maxima.github.io/releases/download/cliente-v7.8.33/PRO-2000_Cliente_Installer_v7.8.33.exe",
         "installer_name": "",
         "changelog": [
             "VERSION 7.8.33"
         ],
-        "sha256": "8ed382873a2ff224fa8802b8983cdf34a5882444798a0fd164bdc97177cea242",
-        "signature": "8k_Z6iDOFN2M-sovk6NWxlNowZNxOGyH90n6mPu70mrgwTyHBFtM9OafCIrhYkOVt2ZqopLrWU1Ihd_96UUpDA"
+        "sha256": "a0565be1c7c1f65ecaef9ad29fdad2e96d13ab2c809bd0fcb07059e13a6b1cf5",
+        "signature": "QCndniMTDPHkzWtK5O9hlerbpAjl95czg9fjRdQvR29TKMsEOvW0-EbOBgBLSZgh1EviWrG8I39Mq1zLFp1pDQ"
     },
     "history": []
 }
